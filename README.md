@@ -13,4 +13,4 @@ CRA mở trang web trên cổng `3000`. Trang đăng nhập admin ở `/auth/sig
 Các biến `REACT_APP_*` đi vào bundle tải xuống trình duyệt. Nếu bật bản đồ, dùng key trình duyệt ở `REACT_APP_MAPS_API_KEY` và giới hạn theo website và API trong Google Cloud. Giữ thông tin xác thực backend trong cấu hình riêng của backend.
 
 
-Phiên bản gốc do `@vantien0106` và `@khoabase` phát triển. Phiên bản này do `@phongkhongxai` chỉnh sửa và duy trì.
+## Phiên bản gốc do `@vantien0106` và `@khoabase` phát triển. Phiên bản này do `@phongkhongxai` chỉnh sửa và duy trì.
